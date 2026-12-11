@@ -1,0 +1,4 @@
+{
+  "appId": "ca-app-pub-3940256099942544~3347511713",
+  "_note": "This is Google's public TEST App ID. Replace with YOUR AdMob App ID (looks like ca-app-pub-1234567890123456~1234567890) before release, then run: npm run regen"
+}

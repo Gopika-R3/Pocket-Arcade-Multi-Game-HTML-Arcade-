@@ -1,0 +1,22 @@
+{
+  "name": "pixel-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pixel Arcade - 6 retro mini-games (Android, Capacitor + AdMob)",
+  "scripts": {
+    "sync": "npx cap sync android",
+    "open": "npx cap open android",
+    "icons": "npx @capacitor/assets generate --android",
+    "regen": "node tools/regen.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor-community/admob": "^8.5.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.7.1"
+  }
+}

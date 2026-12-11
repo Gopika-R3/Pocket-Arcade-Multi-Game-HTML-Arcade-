@@ -1,0 +1,7 @@
+{
+  "appId": "com.pixelarcade.retrogame",
+  "appName": "Pixel Arcade",
+  "webDir": "www",
+  "backgroundColor": "#0a0a12",
+  "android": { "allowMixedContent": false }
+}
